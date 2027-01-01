@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>skavaS2</title>
 <meta name="description" content="skavaS2 — проекты и контакты.">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light">
 <meta name="theme-color" content="#17120e">
 <link rel="icon" href="avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -142,13 +142,78 @@
     * { transition: none !important; }
     .ripple { display: none; }
   }
+
+  :root{color-scheme:light}
+  body{background:repeating-conic-gradient(#ff0 0 25%,#0f0 0 50%) 0 0/70px 70px;color:#00f;font-family:'Comic Sans MS','Comic Neue',cursive}
+  .top{background:#f0f;border-bottom:12px ridge #0ff}
+  marquee{background:red;color:#ff0;font-size:1.6rem;font-weight:700;padding:6px}
+  .hero{display:block;text-align:center;background:#0ff;border:14px ridge #f0f;margin-top:16px;padding:24px 8px}
+  h1{font-family:Impact,'Comic Sans MS',sans-serif;letter-spacing:0;color:#f00;text-shadow:4px 4px #ff0,8px 8px #00f;transform:rotate(-5deg)}
+  .lead{max-width:none;color:#006400;background:#ff0;text-decoration:underline wavy red}
+  .cta,.status{justify-content:center}
+  .btn,.btn.filled,.btn.outlined{border:6px outset #ccc;border-radius:0;background:silver;color:#000;box-shadow:none;height:auto;padding:10px 14px;font:700 1.1rem 'Comic Sans MS',cursive}
+  .btn:nth-child(2){transform:rotate(4deg);background:#f90}
+  h2{background:#000;color:#0f0;text-align:center;border:6px dotted #f00;padding:4px}
+  h2::before,h2::after{content:' ⭐ '}
+  .card,a.card:hover,.card.soon,.panel,.facts,.contacts,.chip{background:#fcf;border:8px groove #f90;border-radius:0;box-shadow:none;color:#00f}
+  .card{transform:rotate(-2deg)}
+  .card.soon{transform:rotate(3deg);background:#cff}
+  .card h3,.panel p{font-size:1.6rem;color:#800080}
+  .chip{height:auto;background:#000;color:#0f0}
+  .chip b{color:#f00;font-size:1.5rem}
+  .contacts li:nth-child(odd){background:#cfc}
+  .contacts .lead-ico{border-radius:0;background:red;color:#ff0}
+  .contacts .txt span,.card p,.fact dt,.fact dd{color:#00f}
+  footer{background:#000;color:#0f0;padding:20px 0}
+  .facts{background:#fff;border:6px solid #000;transform:none}
+  .fact dt,.fact dd{color:#000;font-family:Arial,sans-serif;font-size:1.15rem}
+  .fact dd{font-weight:700;overflow-wrap:anywhere}
+  .fact+.fact{box-shadow:inset 0 2px 0 #000}
+  html{cursor:crosshair}
+  .wrap>section:nth-of-type(odd){background:repeating-linear-gradient(45deg,#f00 0 20px,#ff0 20px 40px);padding:16px;border:10px ridge #0f0}
+  h1{animation:wob 2s ease-in-out infinite alternate}
+  @keyframes wob{from{transform:rotate(-12deg) scaleY(1.5)}to{transform:rotate(12deg) scaleX(1.1)}}
+  .btn{animation:wob2 3s ease-in-out infinite alternate}
+  @keyframes wob2{to{transform:rotate(-8deg) scale(1.15)}}
+  h2{font-family:'Comic Sans MS',cursive;font-size:2.4rem}
+  h2::before,h2::after{content:' 🤡💩 '}
+  .junk{position:fixed;font-size:3rem;pointer-events:none;z-index:20;animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  .contacts li{transform:rotate(1.5deg)}
+  .contacts li:nth-child(even){transform:rotate(-2deg)}
+  .brand{font-size:2rem;color:#ff0;text-shadow:3px 3px #000}
+  .hero p.lead{font-family:Papyrus,fantasy;font-size:2rem;transform:skew(-15deg)}
+  .top .tabs a{background:#ff0;color:#f00;border:4px outset #0f0;border-radius:0;font-family:Impact,fantasy}
+  body{background-size:42px 42px;animation:bg 8s linear infinite}
+  @keyframes bg{to{background-position:420px 420px}}
+  .card h3,.panel p,.lead{font-family:'Papyrus','Comic Sans MS',fantasy}
+  .panel{transform:rotate(-4deg) skewX(-6deg);background:repeating-linear-gradient(0deg,#fcf 0 18px,#cff 18px 36px)}
+  .hero{border-style:dashed;border-radius:50% 5% 40% 10%/10% 40% 5% 50%}
+  #projects .cards{transform:rotate(2deg)}
+  .contacts a{animation:slide 3s ease-in-out infinite alternate}
+  @keyframes slide{to{transform:translateX(14px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  h2{transform:rotate(180deg) scaleX(-1) rotate(180deg) rotate(6deg)}
+  .contacts .lead-ico{animation:spin 2s linear infinite}
+  .top .tabs a{background:#0f0;border:4px outset #f00;border-radius:50%;color:#000;margin:2px}
+  .avatar{display:none}
+  main{animation:sway 5s ease-in-out infinite alternate}
+  @keyframes sway{from{transform:rotate(-.8deg)}to{transform:rotate(.8deg)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  html,body,a,button{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Ctext y='38' font-size='38'%3E💩%3C/text%3E%3C/svg%3E"),auto}
+  .lead,.card p,footer span{animation:hue 6s linear infinite;font-size:1.6rem}
+  @keyframes hue{to{filter:hue-rotate(360deg)}}
+  h1{font-size:clamp(4rem,22vw,11rem)}
+  .card{border-style:dashed;border-color:#f00 #0f0 #00f #f0f;border-width:14px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="avatar.jpg" alt="" onerror="this.remove()">skavaS2</a>
+    <a class="brand" href="#top">💩 skavaS2</a>
     <nav class="tabs" aria-label="Разделы">
       <a class="sl" href="#projects">Проекты</a>
       <a class="sl" href="#about">Обо мне</a>
@@ -157,6 +222,7 @@
   </div>
 </header>
 
+<marquee scrollamount="9">🔥🔥 ДОБРО ПОЖАЛОВАТЬ НА САЙТ skavaS2!!! 🔥🔥 ВЫ 1000000-й ПОСЕТИТЕЛЬ (нет) 🔥🔥</marquee>
 <main id="top">
   <div class="wrap">
     <div class="hero">
@@ -175,7 +241,6 @@
           </span>
         </div>
       </div>
-      <div class="avatar" aria-hidden="true">S2</div>
     </div>
 
     <section id="projects">
@@ -228,6 +293,11 @@
   </div>
 </main>
 
+<span class="junk" aria-hidden="true" style="right:4px;bottom:8px">🦄</span><span class="junk" aria-hidden="true" style="left:4px;top:45%">🍕</span>
+<marquee direction="right" scrollamount="14">🚧 САЙТ ВЕЧНО В РАЗРАБОТКЕ 🚧 ЛУЧШЕ ВСЕГО ВЫГЛЯДИТ НА КАЛЬКУЛЯТОРЕ 🚧</marquee>
+<p style="background:#000;color:#0f0;text-align:center;font:1.4rem monospace;padding:12px;margin-top:32px">Посетителей: 000000<b>1</b> (это ты)<br>Сайт оптимизирован под Internet Explorer 6</p>
+<div style="background:#000;color:#0f0;text-align:center;font:700 1.2rem 'Courier New',monospace;padding:10px">ПОСЕТИТЕЛЕЙ: 000000<span style="color:red">2</span> (один из них вы)<br>🚧 Сайт оптимизирован под Internet Explorer 6 🚧</div>
+<marquee behavior="alternate" scrollamount="20" style="font-size:4rem">🐸🥒🧦🤡💩</marquee>
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> skavaS2</span>
@@ -261,6 +331,50 @@
     } catch (e) { clock.textContent = new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' }); }
   }
   tick(); setInterval(tick, 20000);
+</script>
+<div id="pop" style="position:fixed;z-index:50;left:8%;right:8%;top:28%;max-width:420px;margin:auto;background:silver;border:8px outset #fff;color:#000;text-align:center;font:700 1.2rem 'Comic Sans MS',cursive">
+<div style="background:navy;color:#fff;padding:4px">ВАЖНОЕ_ОКНО.exe</div>
+<p style="padding:16px;font-size:1.4rem">🎉 Поздравляем! Вы выиграли НИЧЕГО!</p>
+<button type="button" onclick="this.parentNode.remove()" style="font:inherit;margin:0 0 16px;padding:8px 24px">Забрать ничего</button></div>
+<script>
+  var junk=['💩','🤡','🦄','🍕','🐸','🧦','🥒'];
+  function pick(){return junk[Math.floor(Math.random()*junk.length)];}
+  function drop(x,y){var e=document.createElement('span');e.textContent=pick();e.setAttribute('aria-hidden','true');
+    e.style.cssText='position:fixed;pointer-events:none;z-index:40;font-size:'+(20+Math.random()*50)+'px;left:'+x+'px;top:'+y+'px;transition:transform 4s linear';
+    document.body.appendChild(e);requestAnimationFrame(function(){requestAnimationFrame(function(){e.style.transform='translateY(100vh) rotate(720deg)';});});
+    setTimeout(function(){e.remove();},4000);}
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){drop(Math.random()*innerWidth,-60);},350);
+    document.addEventListener('pointerdown',function(e){for(var i=0;i<6;i++)drop(e.clientX+Math.random()*80-40,e.clientY);});
+  }
+</script>
+<script>
+  // пищалка на каждый тап
+  var ac;
+  document.addEventListener('click',function(){
+    try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    var o=ac.createOscillator(),g=ac.createGain();o.type='square';g.gain.value=.05;
+    o.frequency.setValueAtTime(900,ac.currentTime);o.frequency.exponentialRampToValueAtTime(90,ac.currentTime+.35);
+    o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.35);}catch(e){}
+  });
+  // убегающая кнопка
+  var run=document.createElement('button');run.type='button';run.textContent='НЕ НАЖИМАТЬ';
+  run.style.cssText="position:fixed;z-index:45;left:30%;bottom:70px;padding:14px;background:red;color:#ff0;border:8px outset #f0f;font:700 1.2rem 'Comic Sans MS',cursive;transition:.25s";
+  var n=0;
+  run.onclick=function(){if(++n<5){run.style.left=Math.random()*55+'%';run.style.bottom=Math.random()*70+'%';run.textContent=['ХА-ХА','МИМО','НУ ПОЧТИ','ПОСЛЕДНИЙ РАЗ'][n-1];}
+    else{document.querySelector('main').style.transform='rotate(2deg)';run.remove();}};
+  document.body.appendChild(run);
+</script>
+<script>
+  var nope=document.querySelector('#pop button'),n=0;
+  nope.addEventListener('click',function(){
+    var w=document.createElement('div');
+    var t=['Вы уверены?','Точно уверены?','Ну всё, вирус 🥒 установлен (шутка)'];
+    w.style.cssText='position:fixed;z-index:60;left:10%;right:10%;top:35%;max-width:360px;margin:auto;background:silver;border:8px outset #fff;color:#000;text-align:center;padding:16px;font:700 1.3rem Comic Sans MS,cursive';
+    (function step(){w.textContent=t[n];var b=document.createElement('button');b.textContent=n<2?'ДА':'ОК, отстаньте';b.style.cssText='display:block;margin:12px auto;padding:10px 24px;font:inherit';
+      b.onclick=function(){n++;if(n<t.length){w.style.top=(15+n*20)+'%';step();}else{w.remove();}};w.appendChild(b);})();
+    document.body.appendChild(w);
+  });
 </script>
 </body>
 </html>
